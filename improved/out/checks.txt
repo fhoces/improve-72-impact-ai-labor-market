@@ -1,0 +1,21 @@
+PASSED  the author's 2010 labor-supply weight, 341 occupations: largest gap 4.9e-09 (in logs)
+PASSED  census codes missing from the author's O*NET file: 11 codes, each completes one occupation
+PASSED  the author's ai percentiles from the raw scores: correlation 0.9988, median gap 1.97 points, not exact
+PASSED  the author's software percentiles from the raw scores: correlation 0.9948, median gap 5.95 points, not exact
+PASSED  the author's robot percentiles from the raw scores: correlation 0.9922, median gap 5.92 points, not exact
+PASSED  both ratios are 1 at a coefficient of 0: 1 and 1
+PASSED  90:10 falls: 0.919 at 0.005
+MISSED  99:90 rises at the two marked coefficients: 0.979 and 0.9624; last at or below 1 at 0.0038
+MISSED  MAIN: fall in 90:10 at the software coefficient rounds to 4: 1.4
+MISSED  MAIN: fall in 90:10 at the robot coefficient rounds to 9: 5.04
+PASSED  Table 8, column 1, coefficient: -0.1349 (0.0433) against -0.13 (0.01)
+MISSED  Table 8, column 1, adjusted R2: 0.0246 against 0.008
+MISSED  Table 8, column 2, coefficient: -0.0782 (0.0222) against -0.11 (0.01)
+MISSED  Table 8, column 2, adjusted R2: 0.381 against 0.064
+MISSED  Table 8, cells: 18930 against 18975 (counts guided the choice of the 1980 crosswalk, so not independent)
+MISSED  Table 4, column 1, coefficient: -0.3175 (0.0249) against -0.29 (0.02)
+MISSED  Table 4, column 1, adjusted R2: 0.1393 against 0.042
+MISSED  Table 4, column 2, coefficient: -0.2644 (0.0185) against -0.28 (0.02)
+MISSED  Table 4, column 2, adjusted R2: 0.3572 against 0.094
+MISSED  Table 4, cells: 6662 against 6708 (counts guided the choice of the 1980 crosswalk, so not independent)
+PASSED  second program in R from the raw extract gives the same numbers: 18 pairs compared

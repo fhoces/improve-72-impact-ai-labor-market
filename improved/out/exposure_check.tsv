@@ -1,0 +1,7 @@
+technology	percentile	occupations	correlation	median_gap	largest_gap	exactly_equal
+ai	top of the occupation's band, rounded up	338	0.99863	2.0	9.0	52
+ai	middle of the band	338	0.99883	1.97	5.9	0
+software	top of the occupation's band, rounded up	338	0.99456	7.0	15.0	28
+software	middle of the band	338	0.99475	5.95	11.7	0
+robot	top of the occupation's band, rounded up	338	0.99191	6.5	17.0	24
+robot	middle of the band	338	0.99219	5.92	12.9	0

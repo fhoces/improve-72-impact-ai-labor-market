@@ -1,0 +1,20 @@
+formula	occupations	median_abs_log_gap	largest_abs_log_gap	correlation	sum_over_the_published_sum
+ages 18-65, all persons: min(hours/35,1)	338	0.124749	2.477542	0.9924248	0.8875198
+ages 18-65, all persons: min(hours/35,1) x weeks/50	338	0.1978018	2.521512	0.9972744	0.8110147
+ages 18-65, all persons: min(hours/35,1) x weeks/52	338	0.2370225	2.560733	0.9972744	0.7798218
+ages 18-65, all persons: min(hours/40,1)	338	0.1412749	2.494959	0.9945042	0.8629445
+ages 18-65, all persons: min(hours/40,1) x weeks/50	338	0.2128539	2.53425	0.9982261	0.7911468
+ages 18-65, all persons: min(hours/40,1) x weeks/52	338	0.2520746	2.57347	0.9982261	0.7607181
+ages 18-65, all persons: hours/35	338	0.06843509	2.30852	0.9983114	1.072684
+ages 18-65, all persons: hours/35 x weeks/50	338	0.006869144	2.344679	0.9998537	0.9869667
+ages 18-65, all persons: hours/35 x weeks/52	338	0.04548682	2.383899	0.9998537	0.9490064
+ages 18-65, all persons: hours/40	338	0.0758178	2.442051	0.9983114	0.9385986
+ages 18-65, all persons: hours/40 x weeks/50	338	0.139586	2.47821	0.9998537	0.8635958
+ages 18-65, all persons: hours/40 x weeks/52	338	0.1788067	2.517431	0.9998537	0.8303806
+ages 18-65, all persons: 1 or 0.5	338	0.1500348	2.498865	0.9947765	0.8603442
+ages 18-65, all persons: 1 or 0.5 x weeks/50	338	0.2214478	2.541283	0.9983532	0.7860495
+ages 18-65, all persons: 1 or 0.5 x weeks/52	338	0.2606685	2.580504	0.9983532	0.7558168
+ages 18-65, all persons: hours/35 x weeks/50 with the other crosswalk	325	0.007420569	3.589454	0.9619196	0.9928266
+ages 16-64, no institutions, no unpaid family workers: hours/35 x weeks/50, midpoints	338	0.01485701	2.354774	0.9998794	0.9789714
+the same, week values solved, the 476 codes of the author's link file only	338	5.558929e-10	2.338298	0.9998811	0.9932153
+the same, week values solved, the 11 codes it lacks placed (PRIMARY)	341	5.455082e-10	4.941979e-09	1	1

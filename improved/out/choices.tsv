@@ -1,0 +1,21 @@
+no	point	primary	what the paper says	settled by	variants run
+1	Persons	ages 16 to 64, worked last year, no institutions, no unpaid family workers	ages 18 to 65, worked last year	exact fit to the author's published weight; for the persons in the wage mean, our choice	ages 18 to 65
+2	Labor-supply weight	person weight x hours/35 x weeks/50, no cap	person weight times fraction of full-time work	exact fit to the author's published weight	person weight alone for the means
+3	Weeks in 2010 (six intervals)	7.958, 21.081, 32.941, 42.282, 48.172, 51.828	nothing	solved from the author's published weight	none
+4	Occupation codes, 2010	the author's own O*NET file, plus 11 codes placed by the weight	classification of Dorn (2009), extended by Deming (2017)	exact fit to the author's published weight	crosswalk of another author's package
+5	Occupation codes, 1980	Dorn's file for 1980 codes	same	counts of cells, no income used	14 codes kept apart
+6	Self-employed	left out	nothing	the cleaning code the paper says it modified	included when they report a wage
+7	Zero or missing wages	left out	nothing	same	none
+8	Top codes	1980 top code times 1.5; winsorizing does the rest	nothing	same	none
+9	Full-time full-year	35 hours or more, 40 weeks or more	more than 35 hours and 40 weeks	same	above 35 and above 40; above 35 and 48 or more; all workers
+10	Winsorizing of wages	1st and 99th percentile of weekly wages of all earners of the year, person weights	98% winsorized on full earnings sample by year	the paper's words	inside the full-time full-year sample; hourly wage
+11	Occupation wage	mean of weekly wages	average wage for every occupation	the paper's words	mean of logs; mean of industry cells
+12	Percentiles across occupations	one observation per occupation, no weights, Stata definition	percentiles of the distribution of average wages across occupations	the paper's words	weighted by labor supply; linear interpolation
+13	Occupations with no score	3 left out	nothing	our choice	kept with no change in wage
+14	Coefficients marked in Figure 8	0.0011 and 0.0028 (column 2 of Tables 8 and 4)	the estimates for software and robots	our reading	our own two estimates
+15	Match rule	fall rounds to 4 percent and to 9 percent, both	4% and 9%	fixed before the run	none
+16	Cells of the regressions	occupation by industry, with a full-time full-year wage in both years; no harmonizing of industries	same, no detail on harmonizing	our choice	none
+17	Outcome	100 x change in the log of the cell mean, winsorized at 1 and 99 percent over the cells of the regression	same, sample of the winsorizing not given	the paper's words	mean of logs; winsorized before manufacturing is selected
+18	Weights of the regressions	cell labor supply, mean of 1980 and 2010, both tables	Table 8 says so, Table 4 is silent	the text says the two differ only in the sector	no weights
+19	Earners behind the winsorizing limits	all wage and salary earners of the year, also with a military or no occupation code	full earnings sample by year	noted by the second checker, after the result	only earners with an occupation: 1.35 and 5.08 percent
+20	1980 top code and winsorizing	factor 1.5 first, then winsorizing	nothing	noted by the second checker, after the result	none

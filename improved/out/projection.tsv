@@ -1,0 +1,16 @@
+reading	paper_fall_software_pct	our_fall_software_pct	paper_fall_robots_pct	our_fall_robots_pct	ratio_90_10_software	ratio_90_10_robots	ratio_99_90_software	ratio_99_90_robots	rounds_software/robots	occupations	no_score	no_wage
+PRIMARY	4	1.4	9	5.04	0.986	0.9496	0.979	0.9624	no/no	338	3	0
+percentiles weighted by labor supply	4	1.47	9	7.68	0.9853	0.9232	1.045	1.1031	no/no	338	3	0
+percentiles by linear interpolation	4	1.59	9	6.51	0.9841	0.9349	0.9818	1.0032	no/no	338	3	0
+hours above 35, weeks above 40	4	1.06	9	3.4	0.9894	0.966	0.9773	0.9586	no/no	338	3	0
+hours above 35, 48 weeks or more	4	1.9	9	3.29	0.981	0.9671	0.9816	0.9583	no/no	338	3	0
+self-employed with a wage included	4	1.81	9	5.58	0.9819	0.9442	0.9896	0.9645	no/no	338	3	0
+mean of logs	4	3.02	9	7.58	0.9698	0.9242	1.0018	1.056	no/no	338	3	0
+wages winsorized inside the full-time full-year sample	4	1.61	9	4.43	0.9839	0.9557	0.9799	0.9563	no/no	338	3	0
+hourly wage winsorized, then times hours	4	1.1	9	3.85	0.989	0.9615	1.0027	0.9995	no/no	338	3	0
+occupation means weighted by person weight alone	4	2.71	9	7.51	0.9729	0.9249	0.988	0.9873	no/no	338	3	0
+occupation wage from its industry cells	4	2.4	9	3.74	0.976	0.9626	0.98	1.0379	no/no	338	3	0
+wages of all workers, not only full-time full-year	4	1.84	9	6.61	0.9816	0.9339	0.988	0.9835	no/no	338	3	0
+ages 18 to 65	4	1.27	9	5.72	0.9873	0.9428	0.9767	0.9621	no/no	338	3	0
+the other 2010 crosswalk	4	3.16	9	5.77	0.9684	0.9423	0.9968	0.9698	no/no	323	3	15
+3 occupations with no score kept, no change in wage	4	1.68	9	6.87	0.9832	0.9313	0.9787	0.9612	no/no	341	0	0

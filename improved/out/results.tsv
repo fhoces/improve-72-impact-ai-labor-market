@@ -1,0 +1,77 @@
+output	reading	number	paper	ours	rounds_to_the_printed_number
+Figure 8	PRIMARY	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.4	no
+Figure 8	PRIMARY	fall in 90:10, percent, at the robots coefficient of the paper	9.0	5.04	no
+Figure 8	percentiles weighted by labor supply	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.47	no
+Figure 8	percentiles weighted by labor supply	fall in 90:10, percent, at the robots coefficient of the paper	9.0	7.68	no
+Figure 8	percentiles by linear interpolation	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.59	no
+Figure 8	percentiles by linear interpolation	fall in 90:10, percent, at the robots coefficient of the paper	9.0	6.51	no
+Figure 8	hours above 35, weeks above 40	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.06	no
+Figure 8	hours above 35, weeks above 40	fall in 90:10, percent, at the robots coefficient of the paper	9.0	3.4	no
+Figure 8	hours above 35, 48 weeks or more	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.9	no
+Figure 8	hours above 35, 48 weeks or more	fall in 90:10, percent, at the robots coefficient of the paper	9.0	3.29	no
+Figure 8	self-employed with a wage included	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.81	no
+Figure 8	self-employed with a wage included	fall in 90:10, percent, at the robots coefficient of the paper	9.0	5.58	no
+Figure 8	mean of logs	fall in 90:10, percent, at the software coefficient of the paper	4.0	3.02	no
+Figure 8	mean of logs	fall in 90:10, percent, at the robots coefficient of the paper	9.0	7.58	no
+Figure 8	wages winsorized inside the full-time full-year sample	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.61	no
+Figure 8	wages winsorized inside the full-time full-year sample	fall in 90:10, percent, at the robots coefficient of the paper	9.0	4.43	no
+Figure 8	hourly wage winsorized, then times hours	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.1	no
+Figure 8	hourly wage winsorized, then times hours	fall in 90:10, percent, at the robots coefficient of the paper	9.0	3.85	no
+Figure 8	occupation means weighted by person weight alone	fall in 90:10, percent, at the software coefficient of the paper	4.0	2.71	no
+Figure 8	occupation means weighted by person weight alone	fall in 90:10, percent, at the robots coefficient of the paper	9.0	7.51	no
+Figure 8	occupation wage from its industry cells	fall in 90:10, percent, at the software coefficient of the paper	4.0	2.4	no
+Figure 8	occupation wage from its industry cells	fall in 90:10, percent, at the robots coefficient of the paper	9.0	3.74	no
+Figure 8	wages of all workers, not only full-time full-year	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.84	no
+Figure 8	wages of all workers, not only full-time full-year	fall in 90:10, percent, at the robots coefficient of the paper	9.0	6.61	no
+Figure 8	ages 18 to 65	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.27	no
+Figure 8	ages 18 to 65	fall in 90:10, percent, at the robots coefficient of the paper	9.0	5.72	no
+Figure 8	the other 2010 crosswalk	fall in 90:10, percent, at the software coefficient of the paper	4.0	3.16	no
+Figure 8	the other 2010 crosswalk	fall in 90:10, percent, at the robots coefficient of the paper	9.0	5.77	no
+Figure 8	3 occupations with no score kept, no change in wage	fall in 90:10, percent, at the software coefficient of the paper	4.0	1.68	no
+Figure 8	3 occupations with no score kept, no change in wage	fall in 90:10, percent, at the robots coefficient of the paper	9.0	6.87	no
+Figure 8	PRIMARY with our own estimate of the coefficient	fall in 90:10, percent, software (0.00078)	4.0	1.29	no
+Figure 8	PRIMARY with our own estimate of the coefficient	fall in 90:10, percent, robots (0.00264)	9.0	4.52	no
+Table 8	PRIMARY	coefficient on software exposure, column 1	-0.13	-0.1349	yes
+Table 8	PRIMARY	coefficient on software exposure, column 2	-0.11	-0.0782	no
+Table 4	PRIMARY	coefficient on robot exposure, column 1	-0.29	-0.3175	no
+Table 4	PRIMARY	coefficient on robot exposure, column 2	-0.28	-0.2644	no
+Table 8	no weights	coefficient on software exposure, column 1	-0.13	-0.1319	yes
+Table 8	no weights	coefficient on software exposure, column 2	-0.11	-0.1044	no
+Table 4	no weights	coefficient on robot exposure, column 1	-0.29	-0.2853	yes
+Table 4	no weights	coefficient on robot exposure, column 2	-0.28	-0.2685	no
+Table 8	1980: 14 codes kept apart	coefficient on software exposure, column 1	-0.13	-0.1433	no
+Table 8	1980: 14 codes kept apart	coefficient on software exposure, column 2	-0.11	-0.0859	no
+Table 4	1980: 14 codes kept apart	coefficient on robot exposure, column 1	-0.29	-0.3252	no
+Table 4	1980: 14 codes kept apart	coefficient on robot exposure, column 2	-0.28	-0.2718	no
+Table 8	hours above 35, weeks above 40	coefficient on software exposure, column 1	-0.13	-0.1409	no
+Table 8	hours above 35, weeks above 40	coefficient on software exposure, column 2	-0.11	-0.0802	no
+Table 4	hours above 35, weeks above 40	coefficient on robot exposure, column 1	-0.29	-0.3178	no
+Table 4	hours above 35, weeks above 40	coefficient on robot exposure, column 2	-0.28	-0.2638	no
+Table 8	self-employed with a wage included	coefficient on software exposure, column 1	-0.13	-0.1311	yes
+Table 8	self-employed with a wage included	coefficient on software exposure, column 2	-0.11	-0.0724	no
+Table 4	self-employed with a wage included	coefficient on robot exposure, column 1	-0.29	-0.3129	no
+Table 4	self-employed with a wage included	coefficient on robot exposure, column 2	-0.28	-0.2595	no
+Table 8	mean of logs	coefficient on software exposure, column 1	-0.13	-0.105	no
+Table 8	mean of logs	coefficient on software exposure, column 2	-0.11	-0.0585	no
+Table 4	mean of logs	coefficient on robot exposure, column 1	-0.29	-0.2703	no
+Table 4	mean of logs	coefficient on robot exposure, column 2	-0.28	-0.2236	no
+Table 8	wages winsorized inside the full-time full-year sample	coefficient on software exposure, column 1	-0.13	-0.1412	no
+Table 8	wages winsorized inside the full-time full-year sample	coefficient on software exposure, column 2	-0.11	-0.0853	no
+Table 4	wages winsorized inside the full-time full-year sample	coefficient on robot exposure, column 1	-0.29	-0.336	no
+Table 4	wages winsorized inside the full-time full-year sample	coefficient on robot exposure, column 2	-0.28	-0.2822	yes
+Table 8	hourly wage winsorized, then times hours	coefficient on software exposure, column 1	-0.13	-0.1309	yes
+Table 8	hourly wage winsorized, then times hours	coefficient on software exposure, column 2	-0.11	-0.073	no
+Table 4	hourly wage winsorized, then times hours	coefficient on robot exposure, column 1	-0.29	-0.2967	no
+Table 4	hourly wage winsorized, then times hours	coefficient on robot exposure, column 2	-0.28	-0.2422	no
+Table 8	ages 18 to 65	coefficient on software exposure, column 1	-0.13	-0.1417	no
+Table 8	ages 18 to 65	coefficient on software exposure, column 2	-0.11	-0.086	no
+Table 4	ages 18 to 65	coefficient on robot exposure, column 1	-0.29	-0.3194	no
+Table 4	ages 18 to 65	coefficient on robot exposure, column 2	-0.28	-0.2662	no
+Table 8	the other 2010 crosswalk	coefficient on software exposure, column 1	-0.13	-0.1379	no
+Table 8	the other 2010 crosswalk	coefficient on software exposure, column 2	-0.11	-0.0872	no
+Table 4	the other 2010 crosswalk	coefficient on robot exposure, column 1	-0.29	-0.321	no
+Table 4	the other 2010 crosswalk	coefficient on robot exposure, column 2	-0.28	-0.2658	no
+Table 8	outcome winsorized before manufacturing is selected	coefficient on software exposure, column 1	-0.13	-0.1349	yes
+Table 8	outcome winsorized before manufacturing is selected	coefficient on software exposure, column 2	-0.11	-0.0782	no
+Table 4	outcome winsorized before manufacturing is selected	coefficient on robot exposure, column 1	-0.29	-0.3177	no
+Table 4	outcome winsorized before manufacturing is selected	coefficient on robot exposure, column 2	-0.28	-0.2644	no

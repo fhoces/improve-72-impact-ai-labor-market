@@ -1,0 +1,14 @@
+__pycache__/
+.DS_Store
+.Rhistory
+*.pdf
+*.zip
+*.gz
+*.dta
+*.pkl
+*.npy
+env.sh
+improved/private/
+improved/inputs/
+exposure_by_occ1990dd*
+occ_wage*
