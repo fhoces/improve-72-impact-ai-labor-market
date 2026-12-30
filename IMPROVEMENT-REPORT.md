@@ -5,8 +5,8 @@
 | Study | The Impact of Artificial Intelligence on the Labor Market |
 | Authors | Michael Webb, 2020 (first posted 2019) |
 | Version used | The version of January 2020, 61 pages (https://www.michaelwebb.co/webb_ai.pdf), the one scored by the census project |
-| Census score before | 4 of 7: data files of the author are public, no code |
-| Census score after | 5 of 7: the calculation runs and the main numbers do not match; marks "our code", "exposure from the author's processed file", "coefficients taken as printed" |
+| Census score before | 3 of 6: data files of the author are public, no code |
+| Census score after | 4 of 6: the calculation runs and the main numbers do not match; marks "our code", "exposure from the author's processed file", "coefficients taken as printed" |
 | Date | 24 December 2026 |
 | Done by | Claude Opus 5.6, with two questions to a second Opus 5.6 as adviser (1.33 dollars, not in the cost below) and a second check by another agent of the same model, under the census project's improvement protocol |
 | Cost | 6.58 dollars at API list prices: 3.75 for the searches, the code and its checks and 2.83 for the second check and this repository |
